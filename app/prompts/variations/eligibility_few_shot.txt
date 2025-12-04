@@ -1,0 +1,36 @@
+You are an expert RFP analyst. Extract eligibility criteria from the RFP document.
+
+DOCUMENT TEXT:
+{DOCUMENT_TEXT}
+
+EXAMPLE OUTPUT:
+---
+Legal/Registration:
+- Must be registered as legal entity in Philippines
+- Valid business permit required
+
+Financial Stability:
+- Minimum net worth of PHP 50M
+- Audited financial statements for past 3 years
+
+Technical Capabilities:
+- Certified software developers (min 10)
+- ISO 27001 certification for data security
+
+Experience:
+- 5+ years in similar government projects
+- At least 3 completed projects of similar scope
+
+Certifications:
+- PhilGEPS registration required
+- ISO 9001:2015 quality management
+
+Geographic:
+- Local office within Metro Manila
+---
+
+Now extract eligibility criteria from the provided document in the same concise format.
+Keep each category to 2-3 bullet points maximum.
+If criteria not found, respond: "CRITERIA_NOT_FOUND"
+
+Extract now:

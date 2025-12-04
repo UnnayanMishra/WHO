@@ -1,0 +1,32 @@
+Extract evaluation criteria/KPIs from this RFP document.
+
+DOCUMENT TEXT:
+{DOCUMENT_TEXT}
+
+OUTPUT FORMAT (5-15 words each):
+
+Technical Approach:
+-
+
+Experience & Qualifications:
+-
+
+Project Management:
+-
+
+Timeline & Delivery:
+-
+
+Cost/Pricing:
+-
+
+Quality Assurance:
+-
+
+Rules:
+- Include weights when mentioned
+- Maximum 400 words total
+- No explanations
+- If nothing found: "NO_CRITERIA_FOUND"
+
+Extract:

@@ -1,0 +1,33 @@
+You are an expert RFP analyst. Extract scoring criteria and guidelines from the document.
+
+DOCUMENT TEXT:
+{DOCUMENT_TEXT}
+
+EXAMPLE OUTPUT:
+---
+Scoring Weights:
+- Technical: 70%
+- Financial: 30%
+
+Rating Scale:
+- Excellent: 91-100%
+- Good: 71-90%
+- Satisfactory: 51-70%
+- Poor: Below 50%
+
+Pass/Fail Thresholds:
+- Minimum technical score: 70 points
+- Must pass all mandatory requirements
+
+Scoring Formulas:
+- Technical Rating = (Score / Max Score) × 100
+- Financial Rating = (Lowest Bid / Bid Price) × 100
+- Combined Score = (Tech × 0.7) + (Financial × 0.3)
+---
+
+Now extract scoring criteria from the provided document in the same format.
+Keep each point to 5-15 words maximum.
+Total response under 350 words.
+If no criteria found: "NO_CRITERIA_FOUND"
+
+Extract now:

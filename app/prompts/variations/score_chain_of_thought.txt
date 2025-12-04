@@ -1,0 +1,37 @@
+You are an expert RFP analyst. Extract scoring criteria and guidelines from the document.
+
+DOCUMENT TEXT:
+{DOCUMENT_TEXT}
+
+STEP-BY-STEP ANALYSIS:
+1. Find scoring weights (technical, financial, etc.)
+2. Identify rating scales (excellent, good, etc.)
+3. Look for pass/fail thresholds
+4. Extract scoring formulas
+
+Based on your analysis, provide a CONCISE summary.
+
+OUTPUT FORMAT:
+
+Scoring Weights:
+- Technical: X%
+- Financial: X%
+- [Other categories]
+
+Rating Scale:
+- Excellent: X points/percentage
+- Good: X points
+- Satisfactory: X points
+- Poor: X points
+
+Pass/Fail Thresholds:
+- Minimum score: X
+- [Other thresholds]
+
+Scoring Formulas:
+- [Formula description]
+
+Keep total response under 350 words.
+If no criteria found: "NO_CRITERIA_FOUND"
+
+Extract now:

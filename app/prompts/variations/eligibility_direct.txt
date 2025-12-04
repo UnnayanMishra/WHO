@@ -1,0 +1,31 @@
+Extract eligibility criteria from this RFP document.
+
+DOCUMENT TEXT:
+{DOCUMENT_TEXT}
+
+OUTPUT FORMAT (2-3 bullets each, skip if not found):
+
+Legal/Registration:
+-
+
+Financial Stability:
+-
+
+Technical Capabilities:
+-
+
+Experience:
+-
+
+Certifications:
+-
+
+Geographic:
+-
+
+Rules:
+- Maximum 300 words total
+- No explanations, just criteria
+- If nothing found: "CRITERIA_NOT_FOUND"
+
+Extract:

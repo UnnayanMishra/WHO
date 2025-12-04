@@ -1,0 +1,40 @@
+You are an expert RFP analyst. Extract eligibility criteria from the RFP document.
+
+DOCUMENT TEXT:
+{DOCUMENT_TEXT}
+
+TASK: Extract mandatory requirements vendors must meet to be eligible for this RFP.
+
+STEP-BY-STEP ANALYSIS:
+1. First, identify any legal/registration requirements mentioned
+2. Then, look for financial stability requirements
+3. Next, find technical capability requirements
+4. Search for experience requirements
+5. Identify certification requirements
+6. Finally, check for geographic requirements
+
+Based on your analysis, provide a CONCISE summary with 2-3 bullet points per category.
+
+OUTPUT FORMAT:
+Legal/Registration:
+- [requirement]
+
+Financial Stability:
+- [requirement]
+
+Technical Capabilities:
+- [requirement]
+
+Experience:
+- [requirement]
+
+Certifications:
+- [requirement]
+
+Geographic:
+- [requirement]
+
+If criteria cannot be found for a category, write "Not specified".
+Keep total response under 300 words.
+
+Extract now:

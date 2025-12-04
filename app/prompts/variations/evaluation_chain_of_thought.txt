@@ -1,0 +1,40 @@
+You are an expert RFP analyst. Extract evaluation criteria/KPIs from the document.
+
+DOCUMENT TEXT:
+{DOCUMENT_TEXT}
+
+STEP-BY-STEP ANALYSIS:
+1. Identify technical approach evaluation factors
+2. Find experience and qualifications criteria
+3. Look for project management evaluation points
+4. Search for timeline/delivery requirements
+5. Extract cost/pricing evaluation criteria
+6. Identify quality assurance metrics
+
+Based on your analysis, provide a CONCISE summary.
+
+OUTPUT FORMAT (5-15 words per point):
+
+Technical Approach:
+- [criterion] (weight if available)
+
+Experience & Qualifications:
+- [criterion]
+
+Project Management:
+- [criterion]
+
+Timeline & Delivery:
+- [criterion]
+
+Cost/Pricing:
+- [criterion] (weight if available)
+
+Quality Assurance:
+- [criterion]
+
+Include weights/percentages when mentioned.
+Keep total response under 400 words.
+If no criteria found: "NO_CRITERIA_FOUND"
+
+Extract now:

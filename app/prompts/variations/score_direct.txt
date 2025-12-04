@@ -1,0 +1,30 @@
+Extract scoring criteria from this RFP document.
+
+DOCUMENT TEXT:
+{DOCUMENT_TEXT}
+
+OUTPUT FORMAT:
+
+Scoring Weights:
+- Technical: X%
+- Financial: X%
+
+Rating Scale:
+- Excellent: X
+- Good: X
+- Satisfactory: X
+- Poor: X
+
+Pass/Fail Thresholds:
+-
+
+Scoring Formulas:
+-
+
+Rules:
+- Maximum 350 words
+- Use exact values from document
+- No explanations
+- If nothing found: "NO_CRITERIA_FOUND"
+
+Extract:

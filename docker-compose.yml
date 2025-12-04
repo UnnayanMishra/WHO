@@ -1,0 +1,68 @@
+version: '3.8'
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    platform: linux/amd64
+    container_name: rfp-sqlserver
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=DevPassword123!
+      - MSSQL_PID=Developer
+      - MSSQL_COLLATION=SQL_Latin1_General_CP1_CI_AS
+    ports:
+      - "1433:1433"
+    cap_add:
+      - SYS_PTRACE
+    volumes:
+      - sqlserver_data:/var/opt/mssql
+    healthcheck:
+      test: ["CMD-SHELL", "timeout 1 bash -c '</dev/tcp/localhost/1433' || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    networks:
+      - rfp-network
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: rfp-api
+    environment:
+      - DATABASE_SERVER=sqlserver
+      - DATABASE_PORT=1433
+      - DATABASE_NAME=rfp_db
+      - DATABASE_USER=sa
+      - DATABASE_PASSWORD=DevPassword123!
+      - DATABASE_DRIVER=ODBC Driver 18 for SQL Server
+      - DATABASE_TRUST_CERTIFICATE=yes
+      - AZURE_AD_CLIENT_ID=${AZURE_AD_CLIENT_ID}
+      - AZURE_AD_TENANT_ID=${AZURE_AD_TENANT_ID}
+      - AZURE_AD_AUTHORITY=${AZURE_AD_AUTHORITY}
+      - AZURE_AD_AUDIENCE=${AZURE_AD_AUDIENCE}
+      - JWT_SECRET_KEY=${JWT_SECRET_KEY}
+      - JWT_ALGORITHM=HS256
+      - ACCESS_TOKEN_EXPIRE_MINUTES=60
+      - REFRESH_TOKEN_EXPIRE_DAYS=7
+      - ENVIRONMENT=local
+      - DEBUG=true
+      - LOG_LEVEL=DEBUG
+      - LOG_FORMAT=human
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+    networks:
+      - rfp-network
+
+volumes:
+  sqlserver_data:
+
+networks:
+  rfp-network:
+    driver: bridge

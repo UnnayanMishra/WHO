@@ -1,0 +1,40 @@
+You are an expert RFP analyst. Extract evaluation criteria/KPIs from the document.
+
+DOCUMENT TEXT:
+{DOCUMENT_TEXT}
+
+EXAMPLE OUTPUT:
+---
+Technical Approach:
+- Solution architecture alignment (30%)
+- Innovation and best practices
+- Scalability and performance
+
+Experience & Qualifications:
+- Similar project experience (5+ years)
+- Team certifications and expertise
+
+Project Management:
+- Methodology and governance framework
+- Risk mitigation strategies
+
+Timeline & Delivery:
+- Realistic project schedule
+- Milestone achievement plan
+
+Cost/Pricing:
+- Total cost of ownership (25%)
+- Value for money assessment
+
+Quality Assurance:
+- Testing methodology
+- SLA commitments
+---
+
+Now extract evaluation criteria from the provided document in the same format.
+Keep each point to 5-15 words.
+Include weights/percentages when mentioned.
+Total response under 400 words.
+If no criteria found: "NO_CRITERIA_FOUND"
+
+Extract now:
