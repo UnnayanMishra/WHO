@@ -1,0 +1,21 @@
+{
+    "login": {
+        "success": "Connexion réussie",
+        "error": "Échec de la connexion. Veuillez vérifier vos identifiants."
+    },
+    "register": {
+        "success": "Inscription réussie. Veuillez vous connecter.",
+        "error": "Échec de l'inscription. Veuillez réessayer."
+    },
+    "logout": {
+        "success": "Déconnexion réussie"
+    },
+    "users": {
+        "addSuccess": "Utilisateur {{firstName}} {{lastName}} ajouté avec succès",
+        "addError": "Échec de l'ajout de l'utilisateur. Veuillez réessayer.",
+        "updateRoleSuccess": "Rôle de l'utilisateur mis à jour vers {{role}} avec succès",
+        "updateRoleError": "Échec de la mise à jour du rôle de l'utilisateur. Veuillez réessayer.",
+        "updateStatusSuccess": "Statut de l'utilisateur mis à jour vers {{status}} avec succès",
+        "updateStatusError": "Échec de la mise à jour du statut de l'utilisateur. Veuillez réessayer."
+    }
+}

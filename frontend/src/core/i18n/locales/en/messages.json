@@ -1,0 +1,21 @@
+{
+    "login": {
+        "success": "Login successful",
+        "error": "Login failed. Please check your credentials."
+    },
+    "register": {
+        "success": "Registration successful. Please login.",
+        "error": "Registration failed. Please try again."
+    },
+    "logout": {
+        "success": "Logged out successfully"
+    },
+    "users": {
+        "addSuccess": "User {{firstName}} {{lastName}} added successfully",
+        "addError": "Failed to add user. Please try again.",
+        "updateRoleSuccess": "User role updated to {{role}} successfully",
+        "updateRoleError": "Failed to update user role. Please try again.",
+        "updateStatusSuccess": "User status updated to {{status}} successfully",
+        "updateStatusError": "Failed to update user status. Please try again."
+    }
+}

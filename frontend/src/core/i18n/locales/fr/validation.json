@@ -1,0 +1,13 @@
+{
+    "required": "Ce champ est obligatoire",
+    "email": "Email invalide",
+    "minLength": "Minimum {{count}} caractères",
+    "maxLength": "Maximum {{count}} caractères",
+    "users": {
+        "firstNameRequired": "Le prénom est requis",
+        "lastNameRequired": "Le nom est requis",
+        "emailRequired": "L'e-mail est requis",
+        "emailInvalid": "Veuillez entrer une adresse e-mail valide",
+        "roleRequired": "Le rôle est requis"
+    }
+}

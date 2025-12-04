@@ -1,0 +1,61 @@
+{
+  "app": {
+    "title": "RFP - Evaluation Tool",
+    "loading": "Cargando...",
+    "error": "Ocurrió un error"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "submit": "Submit",
+    "add": "Add",
+    "update": "Update",
+    "close": "Close"
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Logout",
+    "showcase": "Component Showcase"
+  },
+  "users": {
+    "title": "User Management",
+    "addUser": "Create New User",
+    "editUser": "Edit User",
+    "table": {
+      "sr": "Sr",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email ID",
+      "role": "Role",
+      "status": "Status",
+      "actions": "Actions",
+      "editUserTooltip": "Edit User"
+    },
+    "filters": {
+      "searchPlaceholder": "Search by first name, last name, or role",
+      "filterByRole": "Filter by Role",
+      "allRoles": "All Roles",
+      "admin": "Admin",
+      "rfpManager": "RFP Manager"
+    },
+    "form": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "role": "Role",
+      "firstNamePlaceholder": "Enter first name",
+      "lastNamePlaceholder": "Enter last name",
+      "emailPlaceholder": "Enter email address"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+    "app": {
+        "title": "Application d'Entreprise",
+        "loading": "Chargement...",
+        "error": "Une erreur s'est produite"
+    },
+    "actions": {
+        "save": "Enregistrer",
+        "cancel": "Annuler",
+        "delete": "Supprimer",
+        "edit": "Modifier",
+        "create": "Créer",
+        "submit": "Soumettre",
+        "add": "Ajouter",
+        "update": "Mettre à jour",
+        "close": "Fermer"
+    },
+    "navigation": {
+        "home": "Accueil",
+        "dashboard": "Tableau de bord",
+        "profile": "Profil",
+        "settings": "Paramètres",
+        "showcase": "Component Showcase",
+        "logout": "Déconnexion"
+    },
+    "users": {
+        "title": "Gestion des utilisateurs",
+        "addUser": "Créer un nouvel utilisateur",
+        "editUser": "Modifier l'utilisateur",
+        "table": {
+            "sr": "N°",
+            "firstName": "Prénom",
+            "lastName": "Nom",
+            "email": "Adresse e-mail",
+            "role": "Rôle",
+            "status": "Statut",
+            "actions": "Actions",
+            "editUserTooltip": "Modifier l'utilisateur"
+        },
+        "filters": {
+            "searchPlaceholder": "Rechercher par prénom, nom ou rôle",
+            "filterByRole": "Filtrer par rôle",
+            "allRoles": "Tous les rôles",
+            "admin": "Administrateur",
+            "rfpManager": "Gestionnaire RFP"
+        },
+        "form": {
+            "firstName": "Prénom",
+            "lastName": "Nom",
+            "email": "E-mail",
+            "role": "Rôle",
+            "firstNamePlaceholder": "Entrez le prénom",
+            "lastNamePlaceholder": "Entrez le nom",
+            "emailPlaceholder": "Entrez l'adresse e-mail"
+        },
+        "status": {
+            "active": "Actif",
+            "inactive": "Inactif"
+        }
+    }
+}
